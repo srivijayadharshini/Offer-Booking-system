@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tK55LVuZJubAPkO6hW6uX91s4iHKWlHgL1EpdMJDs44=",
+  "Source": "OfferBookingAPI",
+  "BasePath": "_content/OfferBookingAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
